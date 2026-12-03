@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-03",
+    "comex_date": "2026-12-02",
+    "comex_usd_per_oz": 3679.5,
+    "usd_mur": 47.3598
+  },
+  {
     "date": "2026-12-02",
     "comex_date": "2026-12-01",
     "comex_usd_per_oz": 3627.7,
