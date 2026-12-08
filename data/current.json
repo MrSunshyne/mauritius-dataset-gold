@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-07",
-  "price_per_gram": 5967.15,
+  "date": "2026-12-08",
+  "price_per_gram": 5958.12,
   "karats": {
-    "24k": 5967.15,
-    "22k": 5469.89,
-    "21k": 5221.26,
-    "18k": 4475.36
+    "24k": 5958.12,
+    "22k": 5461.61,
+    "21k": 5213.36,
+    "18k": 4468.59
   },
   "forms": [
     {
       "form": "Grains",
       "weight_oz": 0.5,
       "weight_gm": 15.55,
-      "price_per_gm": 5967.15
+      "price_per_gm": 5958.12
     },
     {
       "form": "Grains",
       "weight_oz": 1,
       "weight_gm": 31.1,
-      "price_per_gm": 5967.15
+      "price_per_gm": 5958.12
     },
     {
       "form": "Bar",
       "weight_oz": 3.22,
       "weight_gm": 100,
-      "price_per_gm": 5964.17
+      "price_per_gm": 5955.14
     },
     {
       "form": "Bar",
       "weight_oz": 16.07,
       "weight_gm": 500,
-      "price_per_gm": 5964.17
+      "price_per_gm": 5955.14
     },
     {
       "form": "Bar",
       "weight_oz": 32.15,
       "weight_gm": 1000,
-      "price_per_gm": 5964.17
+      "price_per_gm": 5955.14
     }
   ]
 }
