@@ -1,8 +1,8 @@
 {
-  "total_entries": 5624,
+  "total_entries": 5625,
   "first_date": "2004-01-27",
-  "last_date": "2026-12-15",
-  "generated": "2026-12-16T04:42:43.063Z",
+  "last_date": "2026-12-16",
+  "generated": "2026-12-16T06:00:22.362Z",
   "years": {
     "2004": {
       "entries": 239,
@@ -247,15 +247,15 @@
       "change_pct": 57.6
     },
     "2026": {
-      "entries": 240,
+      "entries": 241,
       "first_date": "2026-01-05",
-      "last_date": "2026-12-15",
+      "last_date": "2026-12-16",
       "open": 6924.22,
-      "close": 5931.03,
+      "close": 5901.44,
       "min": 5613.71,
       "max": 8504.84,
-      "avg": 7018.29,
-      "change_pct": -14.34
+      "avg": 7013.66,
+      "change_pct": -14.77
     }
   }
 }
