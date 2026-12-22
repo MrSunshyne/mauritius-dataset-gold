@@ -10,6 +10,12 @@
   "forms": [
     {
       "form": "Grains",
+      "weight_oz": 0.5,
+      "weight_gm": 15.55,
+      "price_per_gm": 5795.99
+    },
+    {
+      "form": "Grains",
       "weight_oz": 1,
       "weight_gm": 31.1,
       "price_per_gm": 5795.99
@@ -30,12 +36,6 @@
       "form": "Bar",
       "weight_oz": 16.07,
       "weight_gm": 500,
-      "price_per_gm": 5793.09
-    },
-    {
-      "form": "Bar",
-      "weight_oz": 32.15,
-      "weight_gm": 1000,
       "price_per_gm": 5793.09
     }
   ]
