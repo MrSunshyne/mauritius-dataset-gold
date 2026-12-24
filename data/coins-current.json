@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "denominations": [
     {
       "denomination": 100,
       "weight_gm": 3.41,
       "diameter_mm": 16.5,
-      "price": 24280
+      "price": 24620
     },
     {
       "denomination": 250,
       "weight_gm": 8.51,
       "diameter_mm": 22,
-      "price": 57450
+      "price": 58305
     },
     {
       "denomination": 500,
       "weight_gm": 17.03,
       "diameter_mm": 27,
-      "price": 111895
+      "price": 113600
     },
     {
       "denomination": 1000,
       "weight_gm": 34.05,
       "diameter_mm": 32.69,
-      "price": 223790
+      "price": 227200
     }
   ]
 }
